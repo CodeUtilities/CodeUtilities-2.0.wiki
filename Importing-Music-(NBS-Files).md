@@ -5,7 +5,7 @@ First, there are two things you should know:
 - **Music Player**  
 … which contains the codes needed to play music from imported nbs music data.
 - **Music Data Functions**  
-… which contains the data of nbs music. CodeUtilities will generate Song Data Functions from your nbs files.
+… which contains the data of nbs music. CodeUtilities will generate Music Data Functions from your nbs files.
   
 Now, I'll show you how to import music to DiamondFire plots!  
 Make sure you are in dev mode! (/dev)
@@ -21,11 +21,11 @@ Make sure you are in dev mode! (/dev)
 	3. After importing finished, you will receive a note block item in your hotbar. Place the item you got in your codespace.
 	4. Music Data Function setup done!
 3. Finally, play your music:
-	1. Place Call Function code and select the Song Data Function you imported.
+	1. Place Call Function code and select the Music Data Function you imported.
 	2. Place another Call Function code after it, and select `playSong` function.
 	3. Music setup done! This should play your music when these two functions are called.
 
-If you want to import more songs, repeat Step 2 and 3!
+If you want to import more music, repeat Step 2 and 3!
 
 ## Problem?
 ### I can't import nbs file! It says that the file was made using older Note Block Studio version!
@@ -33,11 +33,11 @@ In the latest CodeUtilities, all nbs files must be created, or saved at least on
 Note that **Open Note Block Studio** is different from **Note Block Studio**, Open Note Block Studio is an unofficial continuation of Note Block Studio. You can download it here: https://opennbs.org/  
 If your nbs file is created in older Note Block Studio versions, open the nbs file in Open Note Block Studio and save it!
 
-### Song doesn't play!
+### Music doesn't play!
 Check several things:
-1. Are Song Data Function and playSong function called?  
-Try playing music right after Player Event: Join. If the music plays, then Song Player is not broken.
-2. Did you place all 3 functions inside the Song Player Pack?  
-The functions of the Song Player are `playSong`, `playTick` and `loadSong`. Check that these functions are placed in your codespace.
-3. Is the Song Data Function the latest one?  
-Some people get Song Data Functions from DiamondFire plots where players can share their Code Templates. But the person who uploaded the template might be using older CodeUtilities version. Try importing your own nbs file using `/nbs load <file name>`!
+1. Are Music Data Function and playMusic function called?  
+Try playing music right after Player Event: Join. If the music plays, then Music Player is not broken.
+2. Did you place all 3 functions inside the Music Player Pack?  
+The functions of the Music Player are `playMusic`, `playTick` and `loadMusic`. Check that these functions are placed in your codespace.
+3. Is the Music Data Function the latest one?  
+Some people get Music Data Functions from DiamondFire plots where players can share their Code Templates. But the person who uploaded the template might be using older CodeUtilities version. Try importing your own nbs file using `/nbs load <file name>`!
