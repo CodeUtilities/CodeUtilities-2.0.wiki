@@ -35,9 +35,9 @@ If your nbs file is created in older Note Block Studio versions, open the nbs fi
 
 ### Music doesn't play!
 Check several things:
-1. Are Music Data Function and playMusic function called?  
+1. Are Music Data Function and `playSong` function called?  
 Try playing music right after Player Event: Join. If the music plays, then Music Player is not broken.
 2. Did you place all 3 functions inside the Music Player Pack?  
-The functions of the Music Player are `playMusic`, `playTick` and `loadMusic`. Check that these functions are placed in your codespace.
+The functions of the Music Player are `playSong`, `playTick` and `loadSong`. Check that these functions are placed in your codespace.
 3. Is the Music Data Function the latest one?  
 Some people get Music Data Functions from DiamondFire plots where players can share their Code Templates. But the person who uploaded the template might be using older CodeUtilities version. Try importing your own nbs file using `/nbs load <file name>`!
