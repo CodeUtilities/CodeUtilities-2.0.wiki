@@ -12,6 +12,6 @@ Here's the meaning of the values in that list variable!
 5. *Layer Data* - [NOT USED] The data of each layer in nbs.  
 Format: `=<layer volume>,<layer panning>`
 6. *Song Data Version* - [NOT USED] When the important part in Song Data gets changed, this version string will change. Use it if you want to separate Song Players for each Song Data version, use this value to detect its version!  
-Version format: "v<A>-nbs<B>" <A>: Song Data format version | <B>: Supported Note Block Studio file version. (Current: `v4-nbs4")
+Version format: "v<A>-nbs<B>" <A>: Song Data format version | <B>: Supported Note Block Studio file version. (Current: `v4-nbs4`)
 7. *Loop Start Tick* - [NOT USED] The song tick of where the loop should start. Note that looping is not implemented in default Song Player, but you can use this if you want a proper loop!
 8. *Loop Count* - [NOT USED] How many times the song should loop. 0 means infinite loop.
