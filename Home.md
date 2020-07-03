@@ -1,0 +1,4 @@
+# CodeUtilities
+CodeUtilities is a Minecraft mod for a multiplayer server DiamondFire, the server where you can create custom minigames with block coding.
+This mod adds some useful stuff for when you code your game in DiamondFire, like importing NBS songs, image to hologram converter, and some improved DiamondFire commands which was originally in BlazingUtilities mod.
+
