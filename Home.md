@@ -4,4 +4,4 @@ This mod adds some useful stuff for when you code your game in DiamondFire, like
 
 # Useful Tutorials
 - [How to install CodeUtilities](https://github.com/CodeUtilities/CodeUtilities/wiki/Installation)
-- [How to import Music to your DiamondFire plot](https://github.com/CodeUtilities/CodeUtilities/wiki/Importing-Music-(NBS-Files))
+- [How to import music to your DiamondFire plot](https://github.com/CodeUtilities/CodeUtilities/wiki/Importing-Music-(NBS-Files))
