@@ -1,9 +1,8 @@
-# CodeUtilities
-CodeUtilities is a Minecraft mod for a multiplayer server DiamondFire, the server where you can create custom minigames with block coding.  
-This mod adds some useful stuff for when you code your game in DiamondFire, like importing NBS songs, image to hologram converter, and some improved DiamondFire commands which was originally in BlazingUtilities mod.
+# CodeUtilities Wiki
+## What is CodeUtilities?
+CodeUtilities is a Minecraft mod made for a multiplayer server called [DiamondFire](https://mcdiamondfire.com/). This mod provides various useful features for the server, such as item editing, head database, importing external files to the server (such as music, image and structure files), and much more.
 
-Note: I said that CodeUtilities has image to hologram converter, but as of now, image importing seems to be broken :(
+In this documentation, you can learn how to use some of the main features of the mod.
 
-# Useful Tutorials
-- [How to install CodeUtilities](https://github.com/CodeUtilities/CodeUtilities/wiki/Installation)
-- [How to import music to your DiamondFire plot](https://github.com/CodeUtilities/CodeUtilities/wiki/Importing-Music-(NBS-Files))
+## Contents
+Under construction!
