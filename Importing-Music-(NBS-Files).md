@@ -27,12 +27,6 @@ Make sure you are in dev mode! (/dev)
 
 If you want to import more music, repeat Step 2 and 3!
 
-## Problem?
-### I can't import nbs file! It says that the file was made using older Note Block Studio version!
-In the latest CodeUtilities, all nbs files must be created, or saved at least once, in **Open Note Block Studio v3.7.0** or newer versions!
-Note that **Open Note Block Studio** is different from **Note Block Studio**, Open Note Block Studio is an unofficial continuation of Note Block Studio. You can download it here: https://opennbs.org/  
-If your nbs file is created in older Note Block Studio versions, open the nbs file in Open Note Block Studio and save it!
-
 ### Music doesn't play!
 Check several things:
 1. Are Music Data Function and `playSong` function called?  
