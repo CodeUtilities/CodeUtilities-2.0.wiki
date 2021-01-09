@@ -1,7 +1,7 @@
 # How to install CodeUtilities
 First of all, CodeUtilities requires Fabric Loader to run!
 
-**How to install Fabric**:
+**How to install Fabric Loader**:
 1. Download Fabric Installer from official Fabric website: https://fabricmc.net/use/
 2. Run the installer and select Minecraft version you want to use, and install it
 3. Open Minecraft Launcher and run Fabric that you installed, similar to Forge.
