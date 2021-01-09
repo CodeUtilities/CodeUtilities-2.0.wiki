@@ -7,3 +7,4 @@ In this documentation, you can learn how to use some of the main features of the
 ## Contents
 - [How to Install CodeUtilities](https://github.com/CodeUtilities/CodeUtilities/wiki/Installation)
 - [Importing Music to DiamondFire](https://github.com/CodeUtilities/CodeUtilities/wiki/Importing-Music-(NBS-Files))
+- [Importing Structures to DiamondFire](https://github.com/CodeUtilities/CodeUtilities/wiki/Importing-Structure-Files-to-DiamondFire-(Schem2DF))
