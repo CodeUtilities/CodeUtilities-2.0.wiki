@@ -10,7 +10,7 @@ First of all, Schem2DF supports these types of structure files:
 - Standard NBT files: A file created in Structure Blocks.
 
 These four types of structure files can be imported into your DiamondFire plot using Schem2DF.
-To use Schem2DF in your CodeUtilities, first you need to place your structure files to `.minecraft/schematic` folder.
+To use Schem2DF in your CodeUtilities, first you need to place your structure files to `.minecraft/schematics` folder.
 Then, go into dev mode in your plot and type `/schem load <filename>` to load the structure file you placed.
 
 Now, the mod loads the structure file you specified, after the loading finishes, you will get some Code Templates in your inventory.
