@@ -5,4 +5,4 @@ CodeUtilities is a Minecraft mod made for a multiplayer server called [DiamondFi
 In this documentation, you can learn how to use some of the main features of the mod.
 
 ## Contents
-Under construction!
+- [How to install CodeUtilities](https://github.com/CodeUtilities/CodeUtilities/wiki/Installation)
