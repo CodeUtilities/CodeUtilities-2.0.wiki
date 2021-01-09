@@ -27,7 +27,7 @@ Make sure you are in dev mode! (/dev)
 
 If you want to import more music, repeat Step 2 and 3!
 
-### Music doesn't play!
+## Music doesn't play!
 Check several things:
 1. Are Music Data Function and `playSong` function called?  
 Try playing music right after Player Event: Join. If the music plays, then Music Player is not broken.
