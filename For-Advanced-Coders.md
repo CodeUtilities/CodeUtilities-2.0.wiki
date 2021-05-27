@@ -2,7 +2,7 @@
 Oh, you want to try more advanced stuff? Here, look at this information!
 
 ## songData in Music Data Function
-In the last chest of a Music Data Function, you will see a list variable called `sognData`.
+In the last chest of a Music Data Function, you will see a list variable called `songData`.
 Here's the meaning of the values in that list variable!  
 [NOT USED] means that the value is not used in Song Player. Use them if you need.
 1. *Song Title* - [NOT USED] The song title you can edit in Note Block Studio. If the title is not set, it will be the file name of the nbs. (without extension)
