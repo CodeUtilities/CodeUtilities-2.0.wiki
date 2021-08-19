@@ -50,4 +50,4 @@ As long as you are still connected to the server you will be sent the following 
 ```
 {"type":"template","source":"DFVisual","data":"{\"name\":\"DFVisual Template\",\"data\":\"H4sIAAAAAAAAAKtWSsrJT84uVrKKroYwlayUUvNKMksq4xOTSzLz85R0lDJTgIIQSR2lxKJ0oOpqpcyS1FyQtthaoBhEpZWSUm1sLQCIvxHHUwAAAA==\"}"}
 ```
--> `{"success":""}```_``_``
+-> `{"success":""}`
