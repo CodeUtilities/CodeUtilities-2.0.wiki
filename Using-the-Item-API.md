@@ -9,7 +9,7 @@ To send items, you need to send a json object to the port. **There must be no ne
 
 - `type` - The type of the item you want. Valid types are `nbt`, `template` & `raw_template`.
 - `data` - A **string** containing the data the item will use. Even though certain code items may json objects, please note that they need to be strings!
-- `source` - A **string** representing the name of your application. This is shown in the message that appears when the player receives an item.
+- `source` - A string representing the name of your application. This is shown in the message that appears when the player receives an item.
 
 ### Item Types
 There are 3 current item types that you can send through the CodeUtilities Item API.
